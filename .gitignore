@@ -1,0 +1,7 @@
+assets/
+renders/
+__pycache__/
+.DS_Store
+*.blend1
+*.blend2
+out/motiontest_*.mp4
